@@ -1,5 +1,5 @@
 name: Robomower GitHub Runner
-version: "1.0.1"
+version: "1.0.2"
 slug: robomower_github_runner
 description: Self-hosted GitHub Actions runner for controlled OTA deployment to Robomower.
 url: https://github.com/kris86k/RobomowerRTK
